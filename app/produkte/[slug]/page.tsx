@@ -9,6 +9,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import { ShoppingCart, MessageSquare, ArrowLeft, Plus, Minus, CheckCircle } from "lucide-react";
 import { getProduktBySlug, kategorieLabels } from "@/lib/produkte";
+import Image from "next/image";
 import { useWarenkorb } from "@/lib/warenkorb-store";
 
 export default function ProduktDetailPage({
@@ -41,14 +42,13 @@ export default function ProduktDetailPage({
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
         {/* Bild */}
-        <div className="bg-gradient-to-br from-gray-100 to-gray-200 rounded-xl h-80 lg:h-96 flex items-center justify-center">
-          <span className="text-7xl">
-            {produkt.kategorie === "stahl"
-              ? "🔩"
-              : produkt.kategorie === "rohre"
-              ? "🔧"
-              : "⚙️"}
-          </span>
+        <div className="rounded-xl h-80 lg:h-96 relative overflow-hidden bg-gray-100">
+          <Image
+            src={produkt.bild_url}
+            alt={produkt.name}
+            fill
+            className="object-cover"
+          />
         </div>
 
         {/* Info */}

@@ -26,7 +26,7 @@ export const produkte: Produkt[] = [
     beschreibung:
       "Warmgewalzter I-Träger IPE 200 nach DIN EN 10034. Ideal für Deckenkonstruktionen, Hallenbauten und tragende Stahlstrukturen. Lieferung in Standardlängen von 6 m oder nach Maß.",
     kurzinfo: "Warmgewalzter I-Träger nach DIN EN 10034",
-    bild_url: "/images/ipe200.jpg",
+    bild_url: "/images/ipe200.webp",
     lagerbestand: 150,
     auf_anfrage: false,
     technische_daten: {
@@ -47,7 +47,7 @@ export const produkte: Produkt[] = [
     beschreibung:
       "Breitflanschträger HEA 240 für schwere Tragkonstruktionen. Besonders geeignet für Stützen und Träger mit hohen Querkraftbeanspruchungen.",
     kurzinfo: "Breitflanschträger für schwere Tragkonstruktionen",
-    bild_url: "/images/hea240.jpg",
+    bild_url: "/images/hea240.webp",
     lagerbestand: 80,
     auf_anfrage: false,
     technische_daten: {
@@ -68,7 +68,7 @@ export const produkte: Produkt[] = [
     beschreibung:
       "Warmgewalztes Stahlblech 5 mm Stärke. Universell einsetzbar im Maschinenbau, Stahlbau und in der Fertigung. Zuschnitt auf Maß möglich.",
     kurzinfo: "Warmgewalztes Blech, Zuschnitt auf Maß",
-    bild_url: "/images/blech5mm.jpg",
+    bild_url: "/images/blech5mm.webp",
     lagerbestand: 500,
     auf_anfrage: false,
     technische_daten: {
@@ -89,7 +89,7 @@ export const produkte: Produkt[] = [
     beschreibung:
       "Kaltgewalztes Edelstahlblech 2B-Oberfläche, Werkstoff 1.4301 (304). Für Lebensmittelindustrie, Chemie und dekorative Anwendungen.",
     kurzinfo: "Edelstahl 1.4301, 2B-Oberfläche, kaltgewalzt",
-    bild_url: "/images/edelstahl2mm.jpg",
+    bild_url: "/images/edelstahl2mm.webp",
     lagerbestand: 200,
     auf_anfrage: false,
     technische_daten: {
@@ -129,7 +129,7 @@ export const produkte: Produkt[] = [
     beschreibung:
       "Geschweißtes Edelstahlrohr Werkstoff 1.4301. Gebeizt und passiviert. Für Geländer, Lebensmittelleitungen und dekorative Anwendungen.",
     kurzinfo: "Edelstahlrohr 1.4301, gebeizt & passiviert",
-    bild_url: "/images/edelstahlrohr50x2.jpg",
+    bild_url: "/images/edelstahlrohr50x2.webp",
     lagerbestand: 90,
     auf_anfrage: false,
     technische_daten: {
@@ -169,7 +169,7 @@ export const produkte: Produkt[] = [
     beschreibung:
       "Rechteckiges Hohlprofil, warmgefertigt. Vielseitig einsetzbar im Metallbau, für Rahmen und Gestelle.",
     kurzinfo: "Rechteckhohlprofil, warmgefertigt",
-    bild_url: "/images/rechteck120x60.jpg",
+    bild_url: "/images/rechteck120x60.webp",
     lagerbestand: 75,
     auf_anfrage: false,
     technische_daten: {
@@ -188,7 +188,7 @@ export const produkte: Produkt[] = [
     beschreibung:
       "Präzisionslaserschnitt nach Ihrer CAD-Zeichnung oder DXF-Datei. Materialien: Stahl, Edelstahl, Aluminium bis 25 mm Stärke. Toleranz ±0,1 mm. Auf Anfrage mit Kantenbearbeitung und Oberflächenbehandlung.",
     kurzinfo: "CNC-Laserschnitt nach Ihrer Zeichnung",
-    bild_url: "/images/laser.jpg",
+    bild_url: "/images/laser.webp",
     lagerbestand: 0,
     auf_anfrage: true,
     technische_daten: {
@@ -208,7 +208,7 @@ export const produkte: Produkt[] = [
     beschreibung:
       "Individuelle Schweißkonstruktionen nach Ihren Vorgaben. Von der einfachen Halterung bis zur komplexen Stahlstruktur. WIG, MAG und Elektroschweißen. Lieferung mit Schweißnahtprüfung und Dokumentation auf Wunsch.",
     kurzinfo: "Individuelle Schweißkonstruktionen nach Ihren Plänen",
-    bild_url: "/images/schweiss.jpg",
+    bild_url: "/images/schweiss.webp",
     lagerbestand: 0,
     auf_anfrage: true,
     technische_daten: {

@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import { Trash2, Plus, Minus, ShoppingCart, ArrowRight } from "lucide-react";
+import Image from "next/image";
 import { useWarenkorb } from "@/lib/warenkorb-store";
 
 export default function WarenkorbPage() {
@@ -39,12 +40,8 @@ export default function WarenkorbPage() {
           {items.map(({ produkt, menge }) => (
             <Card key={produkt.id}>
               <CardContent className="p-4 flex gap-4">
-                <div className="w-20 h-20 bg-gradient-to-br from-gray-100 to-gray-200 rounded-lg flex items-center justify-center text-2xl shrink-0">
-                  {produkt.kategorie === "stahl"
-                    ? "🔩"
-                    : produkt.kategorie === "rohre"
-                    ? "🔧"
-                    : "⚙️"}
+                <div className="w-20 h-20 rounded-lg relative overflow-hidden bg-gray-100 shrink-0">
+                  <Image src={produkt.bild_url} alt={produkt.name} fill className="object-cover" />
                 </div>
                 <div className="flex-1 min-w-0">
                   <Link

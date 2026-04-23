@@ -10,6 +10,7 @@ import {
   ArrowRight,
   Star,
 } from "lucide-react";
+import Image from "next/image";
 import { kategorieLabels, produkte } from "@/lib/produkte";
 
 const kategorien = [
@@ -207,8 +208,13 @@ export default function Startseite() {
           {neuesteProdukte.map((p) => (
             <Link key={p.id} href={`/produkte/${p.slug}`} className="group">
               <Card className="overflow-hidden hover:shadow-md transition-shadow">
-                <div className="h-48 bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center">
-                  <span className="text-4xl">🔩</span>
+                <div className="h-48 relative bg-gray-100">
+                  <Image
+                    src={p.bild_url}
+                    alt={p.name}
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
                 </div>
                 <CardContent className="p-4">
                   <Badge variant="secondary" className="mb-2 text-xs">

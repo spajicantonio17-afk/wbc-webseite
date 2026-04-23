@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Search, ShoppingCart, MessageSquare } from "lucide-react";
+import Image from "next/image";
 import { produkte, kategorieLabels, type Kategorie } from "@/lib/produkte";
 import { useWarenkorb } from "@/lib/warenkorb-store";
 import { Suspense } from "react";
@@ -98,14 +99,13 @@ function ProduktlisteInner() {
               className="overflow-hidden hover:shadow-md transition-shadow group"
             >
               <Link href={`/produkte/${p.slug}`}>
-                <div className="h-44 bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center">
-                  <span className="text-4xl">
-                    {p.kategorie === "stahl"
-                      ? "🔩"
-                      : p.kategorie === "rohre"
-                      ? "🔧"
-                      : "⚙️"}
-                  </span>
+                <div className="h-44 bg-gray-100 relative overflow-hidden">
+                  <Image
+                    src={p.bild_url}
+                    alt={p.name}
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
                 </div>
               </Link>
               <CardContent className="p-4">

@@ -83,10 +83,8 @@ export default function Header() {
 
           {/* Mobile menu */}
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
-            <SheetTrigger className="md:hidden">
-              <Button variant="ghost" size="icon">
-                <Menu size={20} />
-              </Button>
+            <SheetTrigger className="md:hidden inline-flex items-center justify-center rounded-md w-9 h-9 hover:bg-accent hover:text-accent-foreground">
+              <Menu size={20} />
             </SheetTrigger>
             <SheetContent side="right" className="w-72">
               <div className="mt-8 flex flex-col gap-4">
